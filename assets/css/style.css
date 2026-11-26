@@ -2284,3 +2284,7 @@ ul {
 .star-pick-btn:hover {
   transform: scale(1.18);
 }
+.testimonial-stars svg{
+  fill: #f59e0b;
+  
+}
