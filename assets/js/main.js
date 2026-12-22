@@ -6,15 +6,17 @@
 document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
   initMobileDrawer();
+  initDrawerAccordions();
   initAnimatedCounters();
   initDonationCalculator();
   initProjectFilters();
+  initCivicTrackerFilters();
+  initDirectorySearchAndFilter();
   initFormHandlers();
   initGalleryFilters();
   initLightboxModal();
   initFloatingSideBar();
   initTestimonialCarousel();
-  initFloatingFeedbackPill();
   initHeroSlideshow();
 });
 
@@ -53,9 +55,78 @@ function initMobileDrawer() {
     document.body.style.overflow = '';
   }
 
-  toggleBtn.addEventListener('click', openDrawer);
+  if (toggleBtn) toggleBtn.addEventListener('click', openDrawer);
   if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
   if (overlay) overlay.addEventListener('click', closeDrawer);
+}
+
+// Expandable Mobile Drawer Accordions
+function initDrawerAccordions() {
+  const toggles = document.querySelectorAll('.drawer-acc-toggle');
+  toggles.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sub = btn.nextElementSibling;
+      if (!sub) return;
+      const isCollapsed = sub.classList.contains('collapsed');
+      sub.classList.toggle('collapsed', !isCollapsed);
+      btn.setAttribute('aria-expanded', String(isCollapsed));
+    });
+  });
+}
+
+// Interactive Filter for Know Your District Directory
+function initDirectorySearchAndFilter() {
+  const searchInput = document.getElementById('district-search');
+  const categorySelect = document.getElementById('district-category-filter');
+  const rows = document.querySelectorAll('[data-directory-item]');
+
+  if (!rows.length || (!searchInput && !categorySelect)) return;
+
+  function applyFilter() {
+    const query = (searchInput?.value || '').trim().toLowerCase();
+    const cat = (categorySelect?.value || 'all').toLowerCase();
+
+    rows.forEach(el => {
+      const itemCat = (el.getAttribute('data-category') || '').toLowerCase();
+      const text = (el.textContent || '').toLowerCase();
+      const matchCat = cat === 'all' || itemCat === cat;
+      const matchText = !query || text.includes(query);
+      el.style.display = (matchCat && matchText) ? '' : 'none';
+    });
+  }
+
+  if (searchInput) searchInput.addEventListener('input', applyFilter);
+  if (categorySelect) categorySelect.addEventListener('change', applyFilter);
+}
+
+// Interactive Filter for Civic Issue Status Tracker
+function initCivicTrackerFilters() {
+  const statusSelect = document.getElementById('tracker-status-filter');
+  const authSelect = document.getElementById('tracker-authority-filter');
+  const searchInput = document.getElementById('tracker-search');
+  const rows = document.querySelectorAll('[data-tracker-row]');
+
+  if (!rows.length || (!statusSelect && !authSelect && !searchInput)) return;
+
+  function applyTrackerFilter() {
+    const status = (statusSelect?.value || 'all').toLowerCase();
+    const authority = (authSelect?.value || 'all').toLowerCase();
+    const q = (searchInput?.value || '').trim().toLowerCase();
+
+    rows.forEach(row => {
+      const rowStatus = (row.getAttribute('data-status') || '').toLowerCase();
+      const rowAuth = (row.getAttribute('data-authority') || '').toLowerCase();
+      const text = (row.textContent || '').toLowerCase();
+      const ok = (status === 'all' || rowStatus === status)
+        && (authority === 'all' || rowAuth.includes(authority))
+        && (!q || text.includes(q));
+      row.style.display = ok ? '' : 'none';
+    });
+  }
+
+  if (statusSelect) statusSelect.addEventListener('change', applyTrackerFilter);
+  if (authSelect) authSelect.addEventListener('change', applyTrackerFilter);
+  if (searchInput) searchInput.addEventListener('input', applyTrackerFilter);
 }
 
 // Animated Impact Counter Numbers
@@ -193,48 +264,25 @@ function initProjectFilters() {
   });
 }
 
-// Form Handlers & UPI Scanner Modal Trigger
+// Form Handlers (Compliant Submission Flows Without Unverified Gateways)
 function initFormHandlers() {
   const forms = document.querySelectorAll('form[data-handle]');
   forms.forEach(form => {
-    // Dynamic Volunteer Fee Button update
-    const feeOptions = form.querySelectorAll('input[name="volunteer_fee"]');
-    const volSubmitBtn = form.querySelector('#volunteer-submit-btn');
-    if (feeOptions.length > 0 && volSubmitBtn) {
-      feeOptions.forEach(opt => {
-        opt.addEventListener('change', () => {
-          const val = opt.value;
-          volSubmitBtn.innerHTML = `<i data-lucide="check-circle-2"></i> Pay Registration Fee (₹${val}) & Register`;
-          if (window.lucide) window.lucide.createIcons();
-
-          const feeCards = form.querySelectorAll('.fee-option-card');
-          feeCards.forEach(c => {
-            c.classList.remove('active');
-            c.style.borderColor = 'rgba(255,255,255,0.15)';
-          });
-          const parentCard = opt.closest('.fee-option-card');
-          if (parentCard) {
-            parentCard.classList.add('active');
-            parentCard.style.borderColor = 'var(--royal-blue)';
-          }
-        });
-      });
-    }
-
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const formType = form.getAttribute('data-handle');
 
-      if (formType === 'donation') {
-        const customInput = form.querySelector('.custom-amount-input');
-        let amount = customInput ? (parseInt(customInput.value, 10) || 500) : 500;
-        openUpiScannerModal(amount, form, 'Donation');
+      if (formType === 'donation-pledge' || formType === 'donation') {
+        showToast('Thank you for your interest in supporting GBNVS. Live online payment will open once bank & statutory compliance verification is complete.');
+        form.reset();
       } else if (formType === 'volunteer') {
-        const selectedFee = form.querySelector('input[name="volunteer_fee"]:checked');
-        let fee = selectedFee ? (parseInt(selectedFee.value, 10) || 250) : 250;
-        openUpiScannerModal(fee, form, 'Volunteer Registration Fee');
+        showToast('Thank you for registering as a GBNVS volunteer! Our coordination team will contact you shortly.');
+        form.reset();
+      } else if (formType === 'civic-issue') {
+        showToast('Your civic issue submission has been recorded for GBNVS review & follow-up.');
+        form.reset();
       } else if (formType === 'contact') {
-        showToast('✉️ Message sent successfully! We will get back to you within 24 hours.');
+        showToast('Message received! Our team will get back to you soon.');
         form.reset();
       }
     });
@@ -507,24 +555,24 @@ function initLightboxModal() {
   });
 }
 
-// Injects Floating Right Edge Action Buttons (Donate, Volunteer, WhatsApp Channel)
+// Injects Floating Right Edge Action Buttons (Raise Civic Issue, Volunteer, Know Your District)
 function initFloatingSideBar() {
   if (document.querySelector('.floating-side-bar')) return;
 
   const floatingBar = document.createElement('div');
   floatingBar.className = 'floating-side-bar';
   floatingBar.innerHTML = `
-    <a href="donate.html" class="floating-side-btn btn-side-donate" title="Donate Now to GBNVS">
-      <span class="side-icon"><i data-lucide="heart" style="width: 20px; height: 20px;"></i></span>
-      <span class="side-text">Donate Now</span>
+    <a href="contact.html#raise-issue" class="floating-side-btn btn-side-donate" title="Raise a Civic Issue">
+      <span class="side-icon"><i data-lucide="file-warning" style="width: 20px; height: 20px;"></i></span>
+      <span class="side-text">Raise a Civic Issue</span>
     </a>
-    <a href="volunteer.html" class="floating-side-btn btn-side-volunteer" title="Register as Volunteer">
-      <span class="side-icon"><i data-lucide="heart-handshake" style="width: 20px; height: 20px;"></i></span>
-      <span class="side-text">Volunteer</span>
+    <a href="volunteer.html" class="floating-side-btn btn-side-volunteer" title="Become a Volunteer">
+      <span class="side-icon"><i data-lucide="users" style="width: 20px; height: 20px;"></i></span>
+      <span class="side-text">Become a Volunteer</span>
     </a>
-    <a href="https://www.whatsapp.com/channel/0029VaahfkN545uynHIrEl3T" target="_blank" rel="noopener noreferrer" class="floating-side-btn btn-side-whatsapp" title="Join GBNVS Official WhatsApp Channel">
-      <span class="side-icon"><i data-lucide="message-circle" style="width: 20px; height: 20px;"></i></span>
-      <span class="side-text">WhatsApp Channel</span>
+    <a href="know-your-district.html" class="floating-side-btn btn-side-whatsapp" title="Know Your District Directory">
+      <span class="side-icon"><i data-lucide="landmark" style="width: 20px; height: 20px;"></i></span>
+      <span class="side-text">Know Your District</span>
     </a>
   `;
 

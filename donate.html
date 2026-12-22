@@ -4,551 +4,270 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Make a Donation | Online Contribution Portal | GBNVS NGO</title>
+  <title>Donate / Support | Gautam Buddha Nagar Vikas Samiti (GBNVS)</title>
   <meta name="description"
-    content="Support Gautam Buddha Nagar Vikas Samiti. Donate online with 80G tax benefits to empower child education, health camps, and rural development in UP.">
+    content="Support the Cause. Strengthen the Community. Voluntary contributions to sustain resident-led civic advocacy, public-interest awareness, and community initiatives in Gautam Buddha Nagar.">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
-    .form-card {
-      background: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 3rem;
-      border: 1px solid var(--border-color);
-      box-shadow: var(--shadow-medium);
-    }
-
-    .form-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-    }
-
-    .form-group {
-      margin-bottom: 1.5rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-weight: 700;
-      color: var(--dark-bg);
-      margin-bottom: 8px;
-      font-size: 0.95rem;
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 14px 18px;
-      border: 2px solid var(--border-color);
-      border-radius: var(--radius-md);
-      font-size: 1rem;
-      font-family: inherit;
-      transition: var(--transition);
-      background: var(--light-bg);
-    }
-
-    .form-control:focus {
-      border-color: var(--primary);
-      background: #ffffff;
-      outline: none;
-      box-shadow: 0 0 0 4px var(--primary-glow);
-    }
-
-    .bank-card {
-      background: var(--footer-bg);
-      color: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 2.5rem;
-      position: relative;
-      overflow: hidden;
-      border-top: 4px solid var(--accent);
-      box-shadow: var(--shadow-medium);
-    }
-
-    .bank-card::after {
-      display: none;
-    }
-
-    .donation-banner-card {
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .donation-banner-card:hover .donation-banner-img {
-      transform: scale(1.04);
-    }
-
-    @media (max-width: 992px) {
-      .donation-banner-card {
-        grid-template-columns: 1fr !important;
-      }
-      .donation-banner-card > div:first-child {
-        padding: 2.5rem 1.75rem !important;
-      }
-      .donation-banner-card > div:last-child {
-        min-height: 280px !important;
-        max-height: 380px !important;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .form-grid-2 {
-        grid-template-columns: 1fr;
-      }
-
-      .form-card {
-        padding: 1.5rem;
-      }
-    }
+    .form-card { background: #ffffff; border-radius: var(--radius-lg); padding: 2.5rem; border: 1px solid var(--border-color); box-shadow: var(--shadow-medium); }
+    .form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .form-group { margin-bottom: 1.25rem; }
+    .form-group label { display: block; font-weight: 700; color: var(--charcoal); margin-bottom: 6px; font-size: 0.92rem; }
+    .form-control { width: 100%; padding: 12px 15px; border: 1.5px solid var(--border-color); border-radius: var(--radius-sm); font-size: 0.96rem; font-family: inherit; background: #ffffff; }
+    .bank-card { background: var(--footer-bg); color: #ffffff; border-radius: var(--radius-lg); padding: 2.25rem; border-top: 4px solid var(--accent); box-shadow: var(--shadow-medium); }
+    @media (max-width: 768px) { .form-grid-2 { grid-template-columns: 1fr; } .form-card { padding: 1.5rem; } }
   </style>
 </head>
 
 <body>
 
-  <!-- Slim Royal Blue Utility Strip -->
   <div class="top-bar">
     <div class="container top-bar-flex">
       <div class="top-info">
-        <div class="top-info-item">
-          <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
-          <span>GAUTAM BUDDHA NAGAR | UTTAR PRADESH</span>
-        </div>
+        <div class="top-info-item"><i data-lucide="map-pin" style="width:14px;height:14px;"></i><span>GAUTAM BUDDHA NAGAR | ESTABLISHED 2022</span></div>
       </div>
       <div class="top-actions">
-        <a href="mailto:gbnvsamiti@gmail.com" class="top-info-item">
-          <i data-lucide="mail" style="width: 14px; height: 14px;"></i>
-          <span>gbnvsamiti@gmail.com</span>
-        </a>
-        <span style="opacity: 0.45;">|</span>
-        <a href="tel:+919873939572" class="top-info-item">
-          <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
-          <span>+91 9873939572</span>
-        </a>
-        <span class="tax-badge">80G &amp; 12A Certified</span>
+        <a href="mailto:gbnvsamiti@gmail.com" class="top-info-item"><i data-lucide="mail" style="width:14px;height:14px;"></i><span>gbnvsamiti@gmail.com</span></a>
+        <span style="opacity:0.45;">|</span>
+        <a href="tel:+919873939572" class="top-info-item"><i data-lucide="phone" style="width:14px;height:14px;"></i><span>+91 9873939572</span></a>
+        <span class="tax-badge">Civic Advocacy &amp; Residents' Rights</span>
       </div>
     </div>
   </div>
 
-  <!-- Main Header -->
   <header class="main-header">
     <div class="container header-brand-row">
       <a href="index.html" class="brand-logo">
-        <div class="brand-logo-frame">
-          <img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Original Emblem">
-        </div>
+        <div class="brand-logo-frame"><img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Original Emblem"></div>
         <div class="brand-text">
           <span class="org-title-top">Gautam Buddha Nagar</span>
           <span class="org-title-sub">Vikas Samiti</span>
           <span class="org-title-hindi" lang="hi">गौतमबुद्ध नगर विकास समिति</span>
         </div>
       </a>
-
       <div class="nav-cta">
-        <a href="donate.html" class="btn btn-primary btn-sm">
-          <i data-lucide="heart" style="width: 15px; height: 15px;"></i> Support / Donate
-        </a>
-        <a href="volunteer.html" class="btn btn-outline btn-sm">Volunteer</a>
+        <a href="contact.html#raise-issue" class="btn btn-outline btn-sm">Raise a Civic Issue</a>
+        <a href="donate.html" class="btn btn-primary btn-sm">Donate / Support</a>
       </div>
-
-      <button class="mobile-toggle" aria-label="Toggle Menu">
-        <i data-lucide="menu"></i>
-      </button>
+      <button class="mobile-toggle" aria-label="Toggle Menu"><i data-lucide="menu"></i></button>
     </div>
-
     <div class="header-gold-divider"></div>
-
     <div class="header-nav-bar">
       <div class="container header-nav-inner">
         <nav class="nav-links" aria-label="Primary Navigation">
           <a href="index.html" class="nav-link">Home</a>
-          <a href="about.html" class="nav-link">About</a>
-          <a href="index.html#focus-areas" class="nav-link">Focus Areas</a>
-          <a href="index.html#civic-tracker" class="nav-link">Civic Issues</a>
-          <a href="initiatives.html" class="nav-link">Initiatives</a>
-          <a href="gallery.html" class="nav-link">Gallery</a>
-          <div class="nav-item nav-dropdown">
-            <a href="javascript:void(0)" class="nav-link dropdown-toggle active">
-              Get Involved <i data-lucide="chevron-down" class="dropdown-icon"></i>
-            </a>
-            <div class="dropdown-menu">
-              <a href="donate.html" class="dropdown-item active">
-                <i data-lucide="heart" class="item-icon"></i>
-                <div>
-                  <strong>Make a Donation</strong>
-                  <span class="item-desc">Online Contribution Portal &amp; 80G Receipt</span>
-                </div>
-              </a>
-              <a href="volunteer.html" class="dropdown-item">
-                <i data-lucide="users" class="item-icon"></i>
-                <div>
-                  <strong>Volunteer With Us</strong>
-                  <span class="item-desc">Register As A GBNVS Volunteer</span>
-                </div>
-              </a>
-              <a href="media-events.html" class="dropdown-item">
-                <i data-lucide="newspaper" class="item-icon"></i>
-                <div>
-                  <strong>Media &amp; Events</strong>
-                  <span class="item-desc">Field Drives &amp; Community Campaigns</span>
-                </div>
-              </a>
-            </div>
-          </div>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="initiatives.html" class="nav-link">Our Focus Areas</a>
+          <a href="civic-issues.html" class="nav-link">Civic Issues</a>
+          <a href="residents-rights.html" class="nav-link">Residents' Rights</a>
+          <a href="know-your-district.html" class="nav-link">Know Your District</a>
+          <a href="citizen-hub.html" class="nav-link">Citizen Hub</a>
+          <a href="media-events.html" class="nav-link">Media &amp; Updates</a>
+          <a href="volunteer.html" class="nav-link">Get Involved</a>
           <a href="contact.html" class="nav-link">Contact Us</a>
         </nav>
-
-        <a href="index.html#know-your-district" class="header-district-link">
-          <i data-lucide="landmark" style="width: 15px; height: 15px;"></i>
-          Know Your District
-        </a>
       </div>
     </div>
   </header>
 
-  <!-- Page Header Banner -->
   <div class="page-header-banner">
-    <div class="hero-bg-overlay"></div>
-    <div class="container" style="position: relative; z-index: 2;">
-      <h1 class="page-title">Make a Donation</h1>
+    <div class="container">
+      <h1 class="page-title">Support the Cause. Strengthen the Community.</h1>
       <div class="breadcrumb">
         <a href="index.html">Home</a>
         <span>/</span>
-        <span style="color: #ffffff;">Make a Donation</span>
+        <span style="color: #ffffff;">Donate / Support</span>
       </div>
     </div>
   </div>
 
-  <!-- Donation Impact Showcase Banner (Warm White #FFF9F0 Brand Theme) -->
-  <section class="donation-hero-banner" style="padding: 3.5rem 0; background: var(--warm-white); border-bottom: 4px solid var(--accent); position: relative;">
+  <!-- 3.11 Compliance & Contribution Categories -->
+  <section class="section-padding bg-warm" style="border-bottom: 1px solid var(--border-warm);">
     <div class="container">
-      <div class="donation-banner-card" style="background: #ffffff; border: 1px solid var(--border-warm); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-medium); display: grid; grid-template-columns: 1.15fr 1fr; align-items: stretch;">
-        
-        <!-- Left: Impact Copy & Key Metrics -->
-        <div style="padding: 3rem; display: flex; flex-direction: column; justify-content: center;">
-          <div class="section-subtitle" style="width: fit-content; margin-bottom: 1rem;">
-            100% Tax Deductible (80G) &bull; Direct Grassroots Impact
-          </div>
-          <h2 style="font-size: 2.2rem; font-weight: 900; line-height: 1.2; margin-bottom: 1rem;">
-            <span style="color: var(--primary);">Empower A Child,</span><br>
-            <span style="color: var(--royal-blue);">Transform A Generation</span>
-          </h2>
-          <p style="font-size: 1.02rem; color: var(--charcoal); line-height: 1.7; margin-bottom: 1.75rem;">
-            Your contribution lights up the future of underprivileged rural children and families across Gautam Buddha Nagar. Every rupee directly funds school education kits, village health camps, clean water, and women's self-reliance programs.
-          </p>
-
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 1.75rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 1.15rem 0;">
-            <div>
-              <div style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 900; color: var(--primary);">12,500+</div>
-              <div style="font-family: var(--font-nav); font-size: 0.78rem; color: var(--text-muted); font-weight: 600;">Lives Empowered</div>
-            </div>
-            <div>
-              <div style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 900; color: var(--royal-blue);">45+</div>
-              <div style="font-family: var(--font-nav); font-size: 0.78rem; color: var(--text-muted); font-weight: 600;">Villages Reached</div>
-            </div>
-            <div>
-              <div style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 900; color: var(--accent-dark);">50%</div>
-              <div style="font-family: var(--font-nav); font-size: 0.78rem; color: var(--text-muted); font-weight: 600;">80G Tax Exemption</div>
-            </div>
-          </div>
-
-          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="#donate" class="btn btn-primary btn-lg">
-              <i data-lucide="heart"></i> Donate Online Now
-            </a>
-            <a href="#bank-info" class="btn btn-secondary btn-lg">
-              <i data-lucide="building-2"></i> Bank / CSR Transfer
-            </a>
-          </div>
-        </div>
-
-        <!-- Right: Authentic Impact Photography Showcase -->
-        <div style="position: relative; min-height: 400px; overflow: hidden;">
-          <img src="assets/images/donation_impact_banner.jpg" alt="GBNVS Child Education & Village Support in Gautam Buddha Nagar" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease;" class="donation-banner-img">
-          <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,45,71,0.1) 0%, rgba(20,45,71,0.6) 100%);"></div>
-          
-          <div style="position: absolute; bottom: 20px; right: 20px; background: rgba(255,255,255,0.96); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 12px 18px; display: flex; align-items: center; gap: 12px; box-shadow: var(--shadow-medium);">
-            <div style="width: 40px; height: 40px; border-radius: 10px; background: var(--pale-blue); display: flex; align-items: center; justify-content: center; color: var(--royal-blue); flex-shrink: 0;">
-              <i data-lucide="shield-check" style="width: 22px; height: 22px;"></i>
-            </div>
-            <div>
-              <div style="font-family: var(--font-nav); font-size: 0.92rem; font-weight: 700; color: var(--royal-blue);">Direct Community Impact</div>
-              <div style="font-size: 0.76rem; color: var(--text-muted);">100% Transparent &bull; Audited NGO</div>
-            </div>
-          </div>
-        </div>
-
+      <div class="legal-notice-box" style="margin-bottom: 2rem;">
+        <strong>Statutory &amp; Payment Compliance Notice (Section 3.11):</strong> Online payment gateway acceptance is
+        enabled only after completion of beneficiary bank account verification and applicable statutory compliance
+        checks. <strong>GBNVS does not promise tax deductions (such as Section 80G) or accept foreign contributions
+          without confirmed, current statutory approvals.</strong>
       </div>
-    </div>
-  </section>
 
-  <!-- SECTION 1: DONATE ONLINE CONTRIBUTION PORTAL -->
-  <section class="section-padding bg-light" id="donate">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Make An Impact</span>
-        <h2 class="section-title">Online Contribution Portal</h2>
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <span class="section-subtitle blue">Voluntary Support Categories</span>
+        <h2 class="section-title">How Voluntary Contributions Sustain Resident-Led Work</h2>
         <p class="section-description">
-          All donations to Gautam Buddha Nagar Vikas Samiti are eligible for 50% Tax Deduction under Section 80G of the
-          Income Tax Act, India. Your contribution directly funds grassroots community development.
+          GBNVS is a resident-focused civic advocacy and community development organisation &mdash; not a conventional
+          donation-led charity. Voluntary support helps sustain civic documentation, awareness outreach, and community
+          initiatives.
         </p>
       </div>
 
-      <div class="form-card" style="max-width: 900px; margin: 0 auto;">
-        <form data-handle="donation">
-          <h3
-            style="font-size: 1.4rem; margin-bottom: 1.25rem; color: var(--dark-bg); display: flex; align-items: center; gap: 10px;">
-            <i data-lucide="heart" style="color: var(--primary);"></i> Select Contribution Tier
-          </h3>
+      <div class="grid grid-2" style="gap: 1.25rem; margin-bottom: 2.5rem;">
+        <div class="focus-area-card card-pale-blue"><div class="focus-area-content"><h3>Civic Awareness &amp; Public Initiatives</h3><p>Documentation, citizen workshops, RTI/grievance clinics, and authority representations.</p></div></div>
+        <div class="focus-area-card card-soft-beige"><div class="focus-area-content"><h3>Residents' Welfare</h3><p>Homebuyer, apartment-act, safety, and neighbourhood coordination efforts.</p></div></div>
+        <div class="focus-area-card card-warm-white" style="background:#ffffff;"><div class="focus-area-content"><h3>Education &amp; Awareness</h3><p>Parent-school fee awareness and local educational support initiatives.</p></div></div>
+        <div class="focus-area-card card-soft-green"><div class="focus-area-content"><h3>Environment &amp; Community Initiatives</h3><p>Air/dust monitoring advocacy, green cover, water conservation, and safety awareness.</p></div></div>
+      </div>
 
-          <div class="donation-amounts">
-            <button type="button" class="amount-btn active" data-amount="500">₹500</button>
-            <button type="button" class="amount-btn" data-amount="1500">₹1,500</button>
-            <button type="button" class="amount-btn" data-amount="5000">₹5,000</button>
-            <button type="button" class="amount-btn" data-amount="10000">₹10,000</button>
-          </div>
-
-          <div class="form-group">
-            <label>Custom Donation Amount (₹ INR):</label>
-            <input type="number" class="custom-amount-input" value="500" min="100" placeholder="Enter amount">
-          </div>
-
-          <div class="impact-outcome-box">
-            <div style="font-size: 1.8rem; color: var(--primary);"><i data-lucide="gift"></i></div>
-            <div>
-              <h5 id="impact-title">📚 Primary Education Starter Kit</h5>
-              <p id="impact-desc">Sponsors school bag, textbooks, uniform and stationeries for 1 underprivileged child
-                in Gautam Buddha Nagar.</p>
+      <div class="grid grid-2" style="align-items: start; gap: 2rem;">
+        <!-- Compliance Details Card (Replacing Unverified SBI Details) -->
+        <div class="bank-card" id="bank-info">
+          <h3 style="color: var(--accent); font-size: 1.25rem; margin-bottom: 1rem;">Organisational &amp; Bank Verification Status</h3>
+          <div style="display: grid; gap: 12px; font-size: 0.92rem;">
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">Organisation Name:</span>
+              <strong>Gautam Buddha Nagar Vikas Samiti</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">Registration Number:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">[TO BE CONFIRMED]</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">PAN Number:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">[TO BE CONFIRMED]</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">12A / 12AB Status:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">[VERIFY]</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">80G Approval:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">[VERIFY]</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 8px;">
+              <span style="color: rgba(255,255,255,0.78);">FCRA / Prior Permission:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">[VERIFY]</span>
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+              <span style="color: rgba(255,255,255,0.78);">Beneficiary Bank Account:</span>
+              <span style="color: var(--accent-light); font-weight: 600;">Pending settlement verification</span>
             </div>
           </div>
+          <p style="font-size: 0.84rem; color: rgba(255,255,255,0.8); margin-top: 1.25rem; margin-bottom: 0;">
+            Read our <a href="policies.html#donation-policy" style="color: var(--accent); text-decoration: underline;">Donation Policy</a>,
+            <a href="policies.html#privacy" style="color: var(--accent); text-decoration: underline;">Privacy Policy</a>, and
+            <a href="policies.html#terms" style="color: var(--accent); text-decoration: underline;">Terms &amp; Conditions</a>.
+          </p>
+        </div>
 
-          <h3
-            style="font-size: 1.3rem; margin: 2rem 0 1.25rem 0; color: var(--dark-bg); border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
-            Donor Details (Required for 80G Tax Exemption Receipt)
-          </h3>
-
-          <div class="form-grid-2">
+        <!-- Support Enquiry Form -->
+        <div class="form-card" id="donate">
+          <h3 style="font-size: 1.35rem; color: var(--royal-blue); margin-bottom: 0.65rem;">Express Voluntary Support / Pledge</h3>
+          <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+            Until live gateway &amp; compliance verification is finalised, share how you would like to support GBNVS (resources,
+            expertise, institutional collaboration, or voluntary contribution enquiry).
+          </p>
+          <form data-handle="donation-pledge">
             <div class="form-group">
               <label>Full Name *</label>
               <input type="text" class="form-control" required placeholder="Enter your full name">
             </div>
-
-            <div class="form-group">
-              <label>Email Address *</label>
-              <input type="email" class="form-control" required placeholder="name@example.com">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" class="form-control" required placeholder="name@example.com">
+              </div>
+              <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" class="form-control" required placeholder="+91 98XXXXXXXX">
+              </div>
             </div>
-          </div>
-
-          <div class="form-grid-2">
             <div class="form-group">
-              <label>Mobile Number *</label>
-              <input type="tel" class="form-control" required placeholder="+91 98765 43210">
+              <label>Support Area *</label>
+              <select class="form-control" required>
+                <option value="">-- Select Category --</option>
+                <option value="civic">Civic Awareness &amp; Public Initiatives</option>
+                <option value="welfare">Residents' Welfare</option>
+                <option value="education">Education &amp; Awareness</option>
+                <option value="environment">Environment / Community Initiatives</option>
+                <option value="resources">Non-Monetary / Expertise / Institutional Support</option>
+              </select>
             </div>
-
             <div class="form-group">
-              <label>PAN Card Number (For 80G Tax Receipt)</label>
-              <input type="text" class="form-control" placeholder="ABCDE1234F" style="text-transform: uppercase;">
+              <label>Notes / Enquiry Details</label>
+              <textarea class="form-control" rows="3" placeholder="Share details of your support enquiry..."></textarea>
             </div>
-          </div>
-
-          <div class="form-group">
-            <label>Payment Mode Preference</label>
-            <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 6px;">
-              <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600;">
-                <input type="radio" name="pay_mode" checked> 📱 Instant UPI Payment (GPay / PhonePe / Paytm / BHIM)
+            <div class="form-consent-box">
+              <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer; font-weight: 500; margin: 0;">
+                <input type="checkbox" required style="margin-top: 3px;">
+                <span>I acknowledge the <a href="policies.html#donation-policy" style="color: var(--royal-blue); font-weight: 600; text-decoration: underline;">Donation Policy</a> &amp; <a href="policies.html#privacy" style="color: var(--royal-blue); font-weight: 600; text-decoration: underline;">Privacy Policy</a>.</span>
               </label>
             </div>
-          </div>
-
-          <div style="text-align: center; margin-top: 2rem;">
-            <button type="submit" id="donate-submit-btn" class="btn btn-accent btn-lg"
-              style="width: 100%; padding: 16px; font-size: 1.1rem;">
-              Proceed to Secure Payment ₹500
-            </button>
-            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 12px;">
-              🔒 Instant 80G Tax Certificate emailed automatically after payment completion.
-            </p>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 2: DIRECT BANK TRANSFER & 80G INFO -->
-  <section class="section-padding" id="bank-info">
-    <div class="container">
-      <div class="grid grid-2" style="align-items: center; gap: 3rem;">
-        <div class="bank-card">
-          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem;">
-            <div
-              style="width: 44px; height: 44px; background: rgba(233, 185, 46, 0.16); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--accent);">
-              <i data-lucide="building-2" style="width: 24px; height: 24px;"></i>
-            </div>
-            <div>
-              <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff;">Direct Bank / NEFT / RTGS Transfer</h3>
-              <p style="font-size: 0.82rem; color: rgba(255,255,255,0.75);">For Corporate CSR Contributions &amp; Wire Transfers</p>
-            </div>
-          </div>
-
-          <div style="display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem;">
-            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 8px;">
-              <span style="color: rgba(255,255,255,0.75);">Account Name:</span>
-              <strong>GAUTAM BUDDHA NAGAR VIKAS SAMITI</strong>
-            </div>
-            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 8px;">
-              <span style="color: rgba(255,255,255,0.75);">Bank Name:</span>
-              <strong>State Bank of India (SBI)</strong>
-            </div>
-            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 8px;">
-              <span style="color: rgba(255,255,255,0.75);">Account Number:</span>
-              <strong style="color: var(--accent-light); letter-spacing: 0.5px;">3849 1029 3845</strong>
-            </div>
-            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 8px;">
-              <span style="color: rgba(255,255,255,0.75);">IFSC Code:</span>
-              <strong style="color: var(--accent); letter-spacing: 0.5px;">SBIN0006789</strong>
-            </div>
-            <div style="display: flex; justify-content: space-between;">
-              <span style="color: rgba(255,255,255,0.75);">Branch Location:</span>
-              <span>Commercial Belt, Sector 62, Noida</span>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <div class="badge-tag mb-3">
-            <i data-lucide="shield-check"></i> 80G Tax Exemption Certified
-          </div>
-          <h2 class="section-title" style="margin-bottom: 1.25rem;">Why Donate to GBNVS?</h2>
-          <p class="section-description" style="margin-bottom: 1.5rem;">
-            GBNVS maintains 100% financial transparency. Every rupee contributed goes directly into funding quality healthcare, village schools, green tree plantation, and women's self-reliance.
-          </p>
-
-          <div style="display: flex; flex-direction: column; gap: 16px;">
-            <div style="display: flex; gap: 14px; align-items: flex-start;">
-              <div style="width: 36px; height: 36px; background: var(--pale-blue); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--royal-blue); flex-shrink: 0; margin-top: 2px;">
-                <i data-lucide="file-text" style="width: 20px; height: 20px;"></i>
-              </div>
-              <div>
-                <h4 style="font-size: 1rem; font-weight: 600; color: var(--charcoal); margin-bottom: 2px;">Instant 80G Tax Receipt</h4>
-                <p style="font-size: 0.88rem; color: var(--text-muted);">Receive an official tax deduction certificate instantly on your email upon successful payment.</p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 14px; align-items: flex-start;">
-              <div style="width: 36px; height: 36px; background: var(--pale-red); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--primary); flex-shrink: 0; margin-top: 2px;">
-                <i data-lucide="eye" style="width: 20px; height: 20px;"></i>
-              </div>
-              <div>
-                <h4 style="font-size: 1rem; font-weight: 600; color: var(--charcoal); margin-bottom: 2px;">Audited Financial Reports</h4>
-                <p style="font-size: 0.88rem; color: var(--text-muted);">Our annual audited balance sheets and impact outcomes are published publicly every year.</p>
-              </div>
-            </div>
-
-            <div style="display: flex; gap: 14px; align-items: flex-start;">
-              <div style="width: 36px; height: 36px; background: var(--soft-green); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #166534; flex-shrink: 0; margin-top: 2px;">
-                <i data-lucide="heart-handshake" style="width: 20px; height: 20px;"></i>
-              </div>
-              <div>
-                <h4 style="font-size: 1rem; font-weight: 600; color: var(--charcoal); margin-bottom: 2px;">Direct Grassroots Impact</h4>
-                <p style="font-size: 0.88rem; color: var(--text-muted);">Over 90% of funds go straight into community welfare projects with minimal administrative overhead.</p>
-              </div>
-            </div>
-          </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Support Enquiry</button>
+          </form>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 08 Footer -->
+  <!-- Official Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col">
         <a href="index.html" class="brand-logo" style="margin-bottom: 1.15rem;">
-          <div class="footer-logo-badge">
-            <img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Logo">
-          </div>
+          <div class="footer-logo-badge"><img src="assets/images/logo.jpg" alt="GBNVS Logo"></div>
           <div class="brand-text">
-            <span class="org-title-top" style="color: #ffffff; font-size: 0.95rem;">Gautam Buddha Nagar</span>
-            <span class="org-title-sub" style="color: var(--accent); font-size: 0.85rem;">Vikas Samiti</span>
+            <span class="org-title-top" style="color: #ffffff; font-size: 0.95rem;">Gautam Buddha Nagar Vikas Samiti (GBNVS)</span>
+            <span class="org-title-sub" style="color: var(--accent); font-size: 0.82rem;">Established 2022</span>
           </div>
         </a>
-        <p style="line-height: 1.65; margin-bottom: 0.85rem;">
-          <strong>Residents' Voice. Collective Action. Better Governance.</strong><br>
-          Residents' Rights, Civic Advocacy &amp; Community Development Organisation.
-        </p>
-        <p style="font-size: 0.84rem; color: var(--accent-light); font-weight: 600;">
-          Reg. No: GBN/NGO/2018/4892 | 80G &amp; 12A Certified
-        </p>
+        <p style="line-height: 1.65; margin-bottom: 0.75rem;"><strong>Residents' Voice. Collective Action. Better Governance.</strong></p>
+        <p style="font-size: 0.88rem; color: rgba(255,255,255,0.85);">Working towards residents' rights, better civic infrastructure, public safety and sustainable urban development.</p>
       </div>
-
       <div class="footer-col">
         <h4>Quick Links</h4>
         <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="index.html#focus-areas">Focus Areas</a></li>
-          <li><a href="index.html#civic-tracker">Civic Issues</a></li>
-          <li><a href="index.html#know-your-district">Know Your District</a></li>
-          <li><a href="initiatives.html">Our Initiatives</a></li>
-          <li><a href="gallery.html">Photo &amp; Video Gallery</a></li>
+          <li><a href="initiatives.html">Our Focus Areas</a></li>
+          <li><a href="civic-issues.html">Civic Issues</a></li>
+          <li><a href="residents-rights.html">Residents' Rights</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
-        <h4>Get Involved</h4>
+        <h4>Directories &amp; Action</h4>
         <ul class="footer-links">
-          <li><a href="donate.html">Make a Donation (80G)</a></li>
-          <li><a href="volunteer.html">Volunteer With Us</a></li>
-          <li><a href="media-events.html">Media &amp; Events</a></li>
-          <li><a href="contact.html">Raise a Civic Issue</a></li>
-          <li><a href="javascript:void(0)" onclick="openTestimonialFeedbackModal()"
-              style="color: var(--accent-light); font-weight: 600;">Share Community Feedback</a></li>
+          <li><a href="know-your-district.html">Know Your District</a></li>
+          <li><a href="citizen-hub.html">Citizen Hub</a></li>
+          <li><a href="media-events.html">Media &amp; Updates</a></li>
+          <li><a href="volunteer.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
         <h4>Contact</h4>
-        <p style="margin-bottom: 8px;">✉️ <a href="mailto:gbnvsamiti@gmail.com">gbnvsamiti@gmail.com</a></p>
-        <p style="margin-bottom: 8px;">📞 <a href="tel:+919873939572">+91 9873939572</a></p>
-        <p style="margin-bottom: 1.15rem;">📍 Sector 62, Noida, Gautam Buddha Nagar, UP 201309</p>
-        <a href="donate.html" class="btn btn-gold btn-sm">Support Our Work</a>
+        <p style="margin-bottom: 8px;">Email: <a href="mailto:gbnvsamiti@gmail.com">gbnvsamiti@gmail.com</a></p>
+        <p style="margin-bottom: 8px;">Phone: <a href="tel:+919873939572">+91 9873939572</a></p>
+        <p style="margin-bottom: 1rem;">Gautam Buddha Nagar, Uttar Pradesh</p>
+        <a href="donate.html" class="btn btn-gold btn-sm">Donate / Support</a>
       </div>
     </div>
-
     <div class="footer-bottom">
       <div class="container footer-bottom-flex">
-        <p>&copy; 2026 Gautam Buddha Nagar Vikas Samiti (GBNVS). All Rights Reserved.</p>
+        <p>&copy; 2026 Gautam Buddha Nagar Vikas Samiti. All Rights Reserved.</p>
         <div style="display: flex; gap: 18px; flex-wrap: wrap;">
-          <a href="about.html">Privacy Policy</a>
-          <a href="about.html">Disclaimer</a>
-          <a href="contact.html">Terms</a>
-          <a href="https://www.amnsinfotech.com/" target="_blank" rel="noopener noreferrer">Built By AMNS Infotech</a>
+          <a href="policies.html#privacy">Privacy Policy</a>
+          <a href="policies.html#terms">Terms &amp; Conditions</a>
+          <a href="policies.html#disclaimer">Disclaimer</a>
+          <a href="policies.html#donation-policy">Donation Policy</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Mobile Drawer -->
   <div class="mobile-drawer">
     <button class="drawer-close" aria-label="Close Menu">&times;</button>
     <div class="drawer-links">
       <a href="index.html" class="drawer-link">Home</a>
-      <a href="about.html" class="drawer-link">About</a>
-      <a href="index.html#focus-areas" class="drawer-link">Focus Areas</a>
-      <a href="index.html#civic-tracker" class="drawer-link">Civic Issues</a>
-      <a href="index.html#know-your-district" class="drawer-link">Know Your District</a>
-      <a href="initiatives.html" class="drawer-link">Initiatives</a>
-      <a href="gallery.html" class="drawer-link">Gallery</a>
-      <div class="drawer-dropdown">
-        <span class="drawer-link active" style="display: flex; align-items: center; justify-content: space-between; cursor: default;">Get Involved <i data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></span>
-        <div class="drawer-sublinks">
-          <a href="donate.html" class="drawer-sublink active"><i data-lucide="heart"></i> Make a Donation</a>
-          <a href="volunteer.html" class="drawer-sublink"><i data-lucide="users"></i> Volunteer With Us</a>
-          <a href="media-events.html" class="drawer-sublink"><i data-lucide="newspaper"></i> Media &amp; Events</a>
-        </div>
-      </div>
+      <a href="about.html" class="drawer-link">About Us</a>
+      <a href="initiatives.html" class="drawer-link">Our Focus Areas</a>
+      <a href="civic-issues.html" class="drawer-link">Civic Issues &amp; Interventions</a>
+      <a href="residents-rights.html" class="drawer-link">Residents' Rights</a>
+      <a href="know-your-district.html" class="drawer-link">Know Your District</a>
+      <a href="citizen-hub.html" class="drawer-link">Citizen Empowerment Hub</a>
+      <a href="media-events.html" class="drawer-link">Media &amp; Updates</a>
+      <a href="volunteer.html" class="drawer-link">Get Involved</a>
       <a href="contact.html" class="drawer-link">Contact Us</a>
-    </div>
-    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; flex-direction: column; gap: 10px;">
-      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Raise a Civic Issue</a>
-      <a href="volunteer.html" class="btn btn-gold" style="width: 100%;">Volunteer With Us</a>
     </div>
   </div>
   <div class="drawer-overlay"></div>

@@ -4,70 +4,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Initiatives & Projects | Gautam Buddha Nagar Vikas Samiti (GBNVS)</title>
+  <title>Our Focus Areas | Gautam Buddha Nagar Vikas Samiti (GBNVS)</title>
   <meta name="description"
-    content="Explore GBNVS initiatives in child education, women empowerment, free health camps, environmental tree drives, and rural development in Gautam Buddha Nagar.">
+    content="GBNVS Focus Areas: Civic Infrastructure & Governance, Transportation & Connectivity, Residents' & Homebuyers' Rights, Health/Safety & Security, Education & Parents' Rights, Environment & Sustainability, and Public Representation.">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    .filter-bar {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      margin-bottom: 3rem;
-      flex-wrap: wrap;
-    }
-
-    .filter-btn {
-      padding: 10px 22px;
-      background: var(--pale-blue);
-      border: 1px solid rgba(23, 79, 145, 0.2);
-      border-radius: var(--radius-full);
-      font-family: var(--font-nav);
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: var(--royal-blue);
-      cursor: pointer;
-      transition: var(--transition);
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--royal-blue);
-      color: #ffffff;
-      border-color: var(--royal-blue);
-      box-shadow: 0 4px 14px rgba(23, 79, 145, 0.24);
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-    }
-
-    @media (max-width: 1024px) {
-      .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 768px) {
-      .project-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
 </head>
 
 <body>
 
-  <!-- Slim Royal Blue Utility Strip -->
   <div class="top-bar">
     <div class="container top-bar-flex">
       <div class="top-info">
         <div class="top-info-item">
           <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
-          <span>GAUTAM BUDDHA NAGAR | UTTAR PRADESH</span>
+          <span>GAUTAM BUDDHA NAGAR | ESTABLISHED 2022</span>
         </div>
       </div>
       <div class="top-actions">
@@ -80,12 +31,11 @@
           <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
           <span>+91 9873939572</span>
         </a>
-        <span class="tax-badge">80G &amp; 12A Certified</span>
+        <span class="tax-badge">Civic Advocacy &amp; Residents' Rights</span>
       </div>
     </div>
   </div>
 
-  <!-- Main Header -->
   <header class="main-header">
     <div class="container header-brand-row">
       <a href="index.html" class="brand-logo">
@@ -100,10 +50,8 @@
       </a>
 
       <div class="nav-cta">
-        <a href="donate.html" class="btn btn-primary btn-sm">
-          <i data-lucide="heart" style="width: 15px; height: 15px;"></i> Support / Donate
-        </a>
-        <a href="volunteer.html" class="btn btn-outline btn-sm">Volunteer</a>
+        <a href="contact.html#raise-issue" class="btn btn-outline btn-sm">Raise a Civic Issue</a>
+        <a href="donate.html" class="btn btn-primary btn-sm">Donate / Support</a>
       </div>
 
       <button class="mobile-toggle" aria-label="Toggle Menu">
@@ -117,311 +65,180 @@
       <div class="container header-nav-inner">
         <nav class="nav-links" aria-label="Primary Navigation">
           <a href="index.html" class="nav-link">Home</a>
-          <a href="about.html" class="nav-link">About</a>
-          <a href="index.html#focus-areas" class="nav-link">Focus Areas</a>
-          <a href="index.html#civic-tracker" class="nav-link">Civic Issues</a>
-          <a href="initiatives.html" class="nav-link active">Initiatives</a>
-          <a href="gallery.html" class="nav-link">Gallery</a>
-          <div class="nav-item nav-dropdown">
-            <a href="javascript:void(0)" class="nav-link dropdown-toggle">
-              Get Involved <i data-lucide="chevron-down" class="dropdown-icon"></i>
-            </a>
-            <div class="dropdown-menu">
-              <a href="donate.html" class="dropdown-item">
-                <i data-lucide="heart" class="item-icon"></i>
-                <div>
-                  <strong>Make a Donation</strong>
-                  <span class="item-desc">Online Contribution Portal &amp; 80G Receipt</span>
-                </div>
-              </a>
-              <a href="volunteer.html" class="dropdown-item">
-                <i data-lucide="users" class="item-icon"></i>
-                <div>
-                  <strong>Volunteer With Us</strong>
-                  <span class="item-desc">Register As A GBNVS Volunteer</span>
-                </div>
-              </a>
-              <a href="media-events.html" class="dropdown-item">
-                <i data-lucide="newspaper" class="item-icon"></i>
-                <div>
-                  <strong>Media &amp; Events</strong>
-                  <span class="item-desc">Field Drives &amp; Community Campaigns</span>
-                </div>
-              </a>
-            </div>
-          </div>
+          <a href="about.html" class="nav-link">About Us</a>
+          <a href="initiatives.html" class="nav-link active">Our Focus Areas</a>
+          <a href="civic-issues.html" class="nav-link">Civic Issues</a>
+          <a href="residents-rights.html" class="nav-link">Residents' Rights</a>
+          <a href="know-your-district.html" class="nav-link">Know Your District</a>
+          <a href="citizen-hub.html" class="nav-link">Citizen Hub</a>
+          <a href="media-events.html" class="nav-link">Media &amp; Updates</a>
+          <a href="volunteer.html" class="nav-link">Get Involved</a>
           <a href="contact.html" class="nav-link">Contact Us</a>
         </nav>
-
-        <a href="index.html#know-your-district" class="header-district-link">
-          <i data-lucide="landmark" style="width: 15px; height: 15px;"></i>
-          Know Your District
-        </a>
       </div>
     </div>
   </header>
 
-  <!-- Banner -->
   <div class="page-header-banner">
-    <div class="hero-bg-overlay"></div>
-    <div class="container" style="position: relative; z-index: 2;">
-      <h1 class="page-title">Our Initiatives & Social Impact Projects</h1>
+    <div class="container">
+      <h1 class="page-title">Our Focus Areas</h1>
       <div class="breadcrumb">
         <a href="index.html">Home</a>
         <span>/</span>
-        <span style="color: #ffffff;">Our Initiatives</span>
+        <span style="color: #ffffff;">Our Focus Areas</span>
       </div>
     </div>
   </div>
 
-  <!-- Initiatives Catalog Section -->
+  <!-- 3.3 Seven Core Focus Areas -->
   <section class="section-padding bg-light">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle">Grassroots Interventions</span>
-        <h2 class="section-title">Integrated Development In Action</h2>
+        <span class="section-subtitle blue">Section 3.3 &bull; Areas of Action</span>
+        <h2 class="section-title">Protecting Residents' Rights &amp; Improving Civic Infrastructure</h2>
         <p class="section-description">
-          We work across key social domains to deliver long-lasting, sustainable improvements in rural livelihoods and
-          human dignity.
+          GBNVS concentrates its civic advocacy, representations, and public awareness across seven core domains in
+          Gautam Buddha Nagar.
         </p>
       </div>
 
-      <!-- Filter Buttons -->
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All Initiatives</button>
-        <button class="filter-btn" data-filter="education">Education</button>
-        <button class="filter-btn" data-filter="livelihoods">Women Livelihoods</button>
-        <button class="filter-btn" data-filter="health">Health & Hygiene</button>
-        <button class="filter-btn" data-filter="environment">Environment</button>
+      <div class="grid grid-2" style="gap: 1.5rem;">
+        <article class="policy-card" id="civic-infra" style="background: var(--pale-blue); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: var(--royal-blue);">1. Civic Infrastructure &amp; Governance</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            Roads and road maintenance; drainage and sewerage; water supply and quality; streetlights and public
+            facilities; waste management and sanitation; encroachment and public-space management; coordination with
+            civic authorities.
+          </p>
+        </article>
+
+        <article class="policy-card" id="transport" style="background: var(--warm-white); border-top-color: var(--primary); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: var(--primary);">2. Transportation &amp; Connectivity</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            Greater Noida West Metro; public transport and last-mile connectivity; traffic congestion and road safety;
+            road network improvement; footpaths and pedestrian safety; connectivity between Noida, Greater Noida and
+            surrounding areas.
+          </p>
+        </article>
+
+        <article class="policy-card" id="homebuyers" style="background: var(--soft-beige); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: var(--royal-blue);">3. Residents' &amp; Homebuyers' Rights</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            Delayed possession and registry-related concerns; builder accountability; maintenance and common-area
+            issues; UP Apartment Act awareness; lift safety and maintenance; fire safety and building compliance;
+            RERA-related awareness and grievance guidance.
+          </p>
+        </article>
+
+        <article class="policy-card" id="health-safety" style="background: var(--pale-red); border-top-color: var(--primary); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: var(--primary);">4. Health, Safety &amp; Security</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            Access to healthcare; public health and sanitation; residential and neighbourhood security; fire and emergency
+            safety; women's safety; emergency response awareness; safety audits and awareness campaigns.
+          </p>
+        </article>
+
+        <article class="policy-card" id="education" style="background: var(--pale-blue); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: var(--royal-blue);">5. Education &amp; Parents' Rights</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            School fee hikes; transparency in fee structures; parent-school communication; education-related grievances;
+            safe school transportation; quality and accessibility of education.
+          </p>
+        </article>
+
+        <article class="policy-card" id="environment" style="background: var(--soft-green); margin-bottom: 0;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.65rem; color: #166534;">6. Environment &amp; Sustainability</h3>
+          <p style="color: var(--charcoal); font-size: 0.95rem; margin: 0;">
+            Air pollution and dust control; waste management; water conservation; plantation and green spaces; parks and
+            natural resources; animal welfare and environmental awareness.
+          </p>
+        </article>
       </div>
 
-      <!-- Project Grid -->
-      <div class="project-grid">
-        <!-- Project 1: Education -->
-        <div class="initiative-card project-item" data-category="education" id="education">
-          <div class="initiative-img-box">
-            <img src="assets/images/education.jpg" alt="Shiksha Vikas Abhiyan Child Education">
-            <span class="initiative-category">Education</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Shiksha Vikas Abhiyan</h3>
-            <p>Free supplementary education centers operating in 22 villages. We provide learning kits, remedial classes
-              for board exams, and basic digital literacy for rural kids.</p>
-            <div
-              style="background: var(--pale-blue); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 8,500+ children enrolled | 94% school retention rate.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
+      <article class="policy-card" id="advocacy" style="margin-top: 1.5rem; background: var(--warm-white); border-top-color: var(--accent);">
+        <h3 style="font-size: 1.35rem; margin-bottom: 0.65rem; color: var(--royal-blue);">7. Public Representation &amp; Citizen Advocacy</h3>
+        <p style="color: var(--charcoal); font-size: 0.96rem; margin-bottom: 1.25rem;">
+          Representations to authorities; district administration meetings; civic complaint follow-ups; public
+          awareness campaigns; RTI and grievance-mechanism awareness; citizen participation in policy and infrastructure
+          discussions.
+        </p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="civic-issues.html" class="btn btn-primary btn-sm">View Issue Status Tracker</a>
+          <a href="citizen-hub.html" class="btn btn-secondary btn-sm">Citizen Empowerment Hub</a>
+          <a href="contact.html#partner" class="btn btn-outline btn-sm">Partner With GBNVS</a>
         </div>
-
-        <!-- Project 2: Women Livelihoods -->
-        <div class="initiative-card project-item" data-category="livelihoods" id="women">
-          <div class="initiative-img-box">
-            <img src="assets/images/women_empowerment.jpg" alt="Swayamsiddha Women Vocational Skill Development">
-            <span class="initiative-category">Livelihoods</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Swayamsiddha Mahila Kendra</h3>
-            <p>Empowering rural women through vocational tailoring, sanitary napkin production units, and financial
-              literacy workshops to foster micro-entrepreneurship.</p>
-            <div
-              style="background: var(--soft-beige); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 3,200+ women trained | 18 Active Self Help Groups.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
-        </div>
-
-        <!-- Project 3: Health & Hygiene -->
-        <div class="initiative-card project-item" data-category="health" id="health">
-          <div class="initiative-img-box">
-            <img src="assets/images/health_camp.jpg" alt="Aarogya Gram Seva Health Camp">
-            <span class="initiative-category">Healthcare</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Aarogya Gram Seva</h3>
-            <p>Conducting monthly mobile medical checkup camps, distributing free essential medicines, anemia screening
-              for teenage girls, and maternal health awareness.</p>
-            <div
-              style="background: var(--pale-red); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 140+ Camps Conducted | 18,000+ Free Prescriptions.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
-        </div>
-
-        <!-- Project 4: Environment -->
-        <div class="initiative-card project-item" data-category="environment" id="environment">
-          <div class="initiative-img-box">
-            <img src="assets/images/tree_plantation.jpg" alt="Harihara Green Tree Plantation Drive">
-            <span class="initiative-category">Environment</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Harihara Vasundhara Drive</h3>
-            <p>Large-scale afforestation and tree plantation drives across Gautam Buddha Nagar to combat industrial
-              emissions and preserve indigenous biodiversity.</p>
-            <div
-              style="background: var(--soft-green); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 15,000+ Native Saplings Planted & Maintained.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
-        </div>
-
-        <!-- Project 5: Education / Digital -->
-        <div class="initiative-card project-item" data-category="education">
-          <div class="initiative-img-box">
-            <img src="assets/images/education.jpg" alt="Digital Literacy Mobile Bus">
-            <span class="initiative-category">Digital Education</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Gramin Computer Literacy</h3>
-            <p>Equipping rural schools with solar-powered computer labs and tablet computers to introduce coding and
-              basic IT skills to village youth.</p>
-            <div
-              style="background: var(--warm-white); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 12 School Solar Computer Labs Set Up.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
-        </div>
-
-        <!-- Project 6: Health / Water -->
-        <div class="initiative-card project-item" data-category="health">
-          <div class="initiative-img-box">
-            <img src="assets/images/health_camp.jpg" alt="Clean Drinking Water RO Plants">
-            <span class="initiative-category">Clean Water</span>
-          </div>
-          <div class="initiative-body">
-            <h3>Shuddha Jal Abhiyan</h3>
-            <p>Installing community RO clean drinking water plants in fluorosis-affected villages in Jewar and Greater
-              Noida rural belts.</p>
-            <div
-              style="background: var(--pale-blue); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 1rem; font-size: 0.85rem; color: var(--charcoal);">
-              <strong>Key Milestone:</strong> 8 Community Water Plants Installed.
-            </div>
-            <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
-          </div>
-        </div>
-      </div>
+      </article>
     </div>
   </section>
 
-  <!-- Corporate CSR Partnership Banner -->
-  <section class="section-padding bg-light" style="border-top: 1px solid var(--border-color);">
-    <div class="container" style="text-align: center; max-width: 800px;">
-      <span class="section-subtitle">CSR Partnerships</span>
-      <h2 class="section-title">Partner With GBNVS For Corporate Social Responsibility</h2>
-      <p class="section-description" style="margin-bottom: 2rem;">
-        We offer transparent CSR project implementation, quarterly impact reporting, 80G tax deductions, and NITI Aayog
-        Darpan compliance for corporate organizations in Gautam Buddha Nagar and NCR.
-      </p>
-      <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-        <a href="contact.html" class="btn btn-primary">
-          <i data-lucide="handshake"></i> Request CSR Proposal
-        </a>
-        <a href="volunteer.html" class="btn btn-outline">
-          <i data-lucide="users"></i> Corporate Employee Volunteer Day
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 08 Footer -->
+  <!-- Official Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col">
         <a href="index.html" class="brand-logo" style="margin-bottom: 1.15rem;">
-          <div class="footer-logo-badge">
-            <img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Logo">
-          </div>
+          <div class="footer-logo-badge"><img src="assets/images/logo.jpg" alt="GBNVS Logo"></div>
           <div class="brand-text">
-            <span class="org-title-top" style="color: #ffffff; font-size: 0.95rem;">Gautam Buddha Nagar</span>
-            <span class="org-title-sub" style="color: var(--accent); font-size: 0.85rem;">Vikas Samiti</span>
+            <span class="org-title-top" style="color: #ffffff; font-size: 0.95rem;">Gautam Buddha Nagar Vikas Samiti (GBNVS)</span>
+            <span class="org-title-sub" style="color: var(--accent); font-size: 0.82rem;">Established 2022</span>
           </div>
         </a>
-        <p style="line-height: 1.65; margin-bottom: 0.85rem;">
-          <strong>Residents' Voice. Collective Action. Better Governance.</strong><br>
-          Residents' Rights, Civic Advocacy &amp; Community Development Organisation.
-        </p>
-        <p style="font-size: 0.84rem; color: var(--accent-light); font-weight: 600;">
-          Reg. No: GBN/NGO/2018/4892 | 80G &amp; 12A Certified
-        </p>
+        <p style="line-height: 1.65; margin-bottom: 0.75rem;"><strong>Residents' Voice. Collective Action. Better Governance.</strong></p>
+        <p style="font-size: 0.88rem; color: rgba(255,255,255,0.85);">Working towards residents' rights, better civic infrastructure, public safety and sustainable urban development.</p>
       </div>
-
       <div class="footer-col">
         <h4>Quick Links</h4>
         <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="index.html#focus-areas">Focus Areas</a></li>
-          <li><a href="index.html#civic-tracker">Civic Issues</a></li>
-          <li><a href="index.html#know-your-district">Know Your District</a></li>
-          <li><a href="initiatives.html">Our Initiatives</a></li>
-          <li><a href="gallery.html">Photo &amp; Video Gallery</a></li>
+          <li><a href="initiatives.html">Our Focus Areas</a></li>
+          <li><a href="civic-issues.html">Civic Issues</a></li>
+          <li><a href="residents-rights.html">Residents' Rights</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
-        <h4>Get Involved</h4>
+        <h4>Directories &amp; Action</h4>
         <ul class="footer-links">
-          <li><a href="donate.html">Make a Donation (80G)</a></li>
-          <li><a href="volunteer.html">Volunteer With Us</a></li>
-          <li><a href="media-events.html">Media &amp; Events</a></li>
-          <li><a href="contact.html">Raise a Civic Issue</a></li>
-          <li><a href="javascript:void(0)" onclick="openTestimonialFeedbackModal()"
-              style="color: var(--accent-light); font-weight: 600;">Share Community Feedback</a></li>
+          <li><a href="know-your-district.html">Know Your District</a></li>
+          <li><a href="citizen-hub.html">Citizen Hub</a></li>
+          <li><a href="media-events.html">Media &amp; Updates</a></li>
+          <li><a href="volunteer.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
-
       <div class="footer-col">
         <h4>Contact</h4>
-        <p style="margin-bottom: 8px;">✉️ <a href="mailto:gbnvsamiti@gmail.com">gbnvsamiti@gmail.com</a></p>
-        <p style="margin-bottom: 8px;">📞 <a href="tel:+919873939572">+91 9873939572</a></p>
-        <p style="margin-bottom: 1.15rem;">📍 Sector 62, Noida, Gautam Buddha Nagar, UP 201309</p>
-        <a href="donate.html" class="btn btn-gold btn-sm">Support Our Work</a>
+        <p style="margin-bottom: 8px;">Email: <a href="mailto:gbnvsamiti@gmail.com">gbnvsamiti@gmail.com</a></p>
+        <p style="margin-bottom: 8px;">Phone: <a href="tel:+919873939572">+91 9873939572</a></p>
+        <p style="margin-bottom: 1rem;">Gautam Buddha Nagar, Uttar Pradesh</p>
+        <a href="donate.html" class="btn btn-gold btn-sm">Donate / Support</a>
       </div>
     </div>
-
     <div class="footer-bottom">
       <div class="container footer-bottom-flex">
-        <p>&copy; 2026 Gautam Buddha Nagar Vikas Samiti (GBNVS). All Rights Reserved.</p>
+        <p>&copy; 2026 Gautam Buddha Nagar Vikas Samiti. All Rights Reserved.</p>
         <div style="display: flex; gap: 18px; flex-wrap: wrap;">
-          <a href="about.html">Privacy Policy</a>
-          <a href="about.html">Disclaimer</a>
-          <a href="contact.html">Terms</a>
-          <a href="https://www.amnsinfotech.com/" target="_blank" rel="noopener noreferrer">Built By AMNS Infotech</a>
+          <a href="policies.html#privacy">Privacy Policy</a>
+          <a href="policies.html#terms">Terms &amp; Conditions</a>
+          <a href="policies.html#disclaimer">Disclaimer</a>
+          <a href="policies.html#donation-policy">Donation Policy</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Mobile Drawer -->
   <div class="mobile-drawer">
     <button class="drawer-close" aria-label="Close Menu">&times;</button>
     <div class="drawer-links">
       <a href="index.html" class="drawer-link">Home</a>
-      <a href="about.html" class="drawer-link">About</a>
-      <a href="index.html#focus-areas" class="drawer-link">Focus Areas</a>
-      <a href="index.html#civic-tracker" class="drawer-link">Civic Issues</a>
-      <a href="index.html#know-your-district" class="drawer-link">Know Your District</a>
-      <a href="initiatives.html" class="drawer-link active">Initiatives</a>
-      <a href="gallery.html" class="drawer-link">Gallery</a>
-      <div class="drawer-dropdown">
-        <span class="drawer-link"
-          style="display: flex; align-items: center; justify-content: space-between; cursor: default;">Get Involved <i
-            data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></span>
-        <div class="drawer-sublinks">
-          <a href="donate.html" class="drawer-sublink"><i data-lucide="heart"></i> Make a Donation</a>
-          <a href="volunteer.html" class="drawer-sublink"><i data-lucide="users"></i> Volunteer With Us</a>
-          <a href="media-events.html" class="drawer-sublink"><i data-lucide="newspaper"></i> Media &amp; Events</a>
-        </div>
-      </div>
+      <a href="about.html" class="drawer-link">About Us</a>
+      <a href="initiatives.html" class="drawer-link active">Our Focus Areas</a>
+      <a href="civic-issues.html" class="drawer-link">Civic Issues &amp; Interventions</a>
+      <a href="residents-rights.html" class="drawer-link">Residents' Rights</a>
+      <a href="know-your-district.html" class="drawer-link">Know Your District</a>
+      <a href="citizen-hub.html" class="drawer-link">Citizen Empowerment Hub</a>
+      <a href="media-events.html" class="drawer-link">Media &amp; Updates</a>
+      <a href="volunteer.html" class="drawer-link">Get Involved</a>
       <a href="contact.html" class="drawer-link">Contact Us</a>
-    </div>
-    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; flex-direction: column; gap: 10px;">
-      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Raise a Civic Issue</a>
-      <a href="volunteer.html" class="btn btn-gold" style="width: 100%;">Volunteer With Us</a>
     </div>
   </div>
   <div class="drawer-overlay"></div>

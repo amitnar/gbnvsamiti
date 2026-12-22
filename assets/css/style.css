@@ -545,17 +545,17 @@ ul {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 16px;
 }
 
 .nav-link {
   font-family: var(--font-nav);
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   color: var(--charcoal);
   position: relative;
-  padding: 10px 0;
-  letter-spacing: 0.25px;
+  padding: 11px 0;
+  letter-spacing: 0.15px;
   white-space: nowrap;
 }
 
@@ -1699,7 +1699,7 @@ ul {
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
   .header-nav-bar {
     display: none;
   }
@@ -2448,7 +2448,8 @@ ul {
   margin-bottom: 0.85rem;
 }
 
-.testimonial-stars i {
+.testimonial-stars i,
+.testimonial-stars svg {
   width: 16px;
   height: 16px;
   fill: var(--accent);
@@ -2715,4 +2716,157 @@ ul {
 .star-pick-btn.selected,
 .star-pick-btn.hovered {
   color: var(--accent);
+}
+
+/* ==========================================================================
+   Client Handover Components: Notices, Trackers, Searchable Directory, Guides
+   ========================================================================== */
+.status-submitted {
+  background: var(--soft-beige);
+  color: #6B4A00;
+}
+
+.legal-notice-box,
+.safeguard-banner {
+  background: var(--pale-red);
+  border: 1px solid rgba(169, 37, 45, 0.22);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 1.15rem 1.4rem;
+  color: var(--charcoal);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.safeguard-banner.info {
+  background: var(--pale-blue);
+  border-color: rgba(23, 79, 145, 0.22);
+  border-left-color: var(--royal-blue);
+}
+
+.placeholder-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background: var(--soft-beige);
+  border: 1px solid #DECAA0;
+  color: #6B4A00;
+  font-family: var(--font-nav);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.directory-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow-subtle);
+}
+
+.directory-search-input,
+.directory-select {
+  padding: 10px 14px;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  color: var(--charcoal);
+  background: #ffffff;
+}
+
+.directory-search-input {
+  flex: 1 1 260px;
+}
+
+.directory-search-input:focus,
+.directory-select:focus {
+  outline: none;
+  border-color: var(--royal-blue);
+  box-shadow: 0 0 0 3px rgba(23, 79, 145, 0.14);
+}
+
+.guide-steps-list {
+  display: grid;
+  gap: 0.85rem;
+  counter-reset: step-counter;
+}
+
+.guide-step-item {
+  counter-increment: step-counter;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+}
+
+.guide-step-item::before {
+  content: counter(step-counter);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--royal-blue);
+  color: #ffffff;
+  font-family: var(--font-nav);
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.drawer-acc-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-family: var(--font-nav);
+  font-size: 1.05rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 2px 0;
+  text-align: left;
+}
+
+.drawer-acc-toggle.active {
+  color: var(--accent);
+}
+
+.drawer-sublinks.collapsed {
+  display: none;
+}
+
+.form-consent-box {
+  background: var(--warm-white);
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.86rem;
+  color: var(--charcoal);
+}
+
+.policy-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--royal-blue);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-subtle);
 }
