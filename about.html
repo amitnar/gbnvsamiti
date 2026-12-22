@@ -13,78 +13,103 @@
 
 <body>
 
-  <!-- Top Announcement Bar -->
+  <!-- Slim Royal Blue Utility Strip -->
   <div class="top-bar">
     <div class="container top-bar-flex">
       <div class="top-info">
         <div class="top-info-item">
           <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
-          <span>Gautam Buddha Nagar, UP, India</span>
-        </div>
-        <div class="top-info-item">
-          <i data-lucide="mail" style="width: 14px; height: 14px;"></i>
-          <span>info@gbnvsamiti.org</span>
+          <span>GAUTAM BUDDHA NAGAR | UTTAR PRADESH</span>
         </div>
       </div>
       <div class="top-actions">
-        <span class="tax-badge">✨ 80G Tax Exempted NGO</span>
+        <a href="mailto:gbnvsamiti@gmail.com" class="top-info-item">
+          <i data-lucide="mail" style="width: 14px; height: 14px;"></i>
+          <span>gbnvsamiti@gmail.com</span>
+        </a>
+        <span style="opacity: 0.45;">|</span>
+        <a href="tel:+919873939572" class="top-info-item">
+          <i data-lucide="phone" style="width: 14px; height: 14px;"></i>
+          <span>+91 9873939572</span>
+        </a>
+        <span class="tax-badge">80G &amp; 12A Certified</span>
       </div>
     </div>
   </div>
 
-  <!-- Header -->
+  <!-- Main Header -->
   <header class="main-header">
-    <div class="container navbar">
+    <div class="container header-brand-row">
       <a href="index.html" class="brand-logo">
-        <img src="assets/images/logo.jpg" alt="गौतमबुद्ध नगर विकास समिति Logo"
-          style="height: 52px; width: auto; max-width: 180px; object-fit: contain; border-radius: 8px;">
+        <div class="brand-logo-frame">
+          <img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Original Emblem">
+        </div>
         <div class="brand-text">
-          <h1
-            style="font-size: 1.15rem; font-weight: 800; line-height: 1.15; color: var(--dark-bg); letter-spacing: -0.2px;">
-            गौतमबुद्ध नगर विकास समिति</h1>
-          <p
-            style="font-size: 0.72rem; color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px;">
-            GBN VIKAS SAMITI</p>
+          <span class="org-title-top">Gautam Buddha Nagar</span>
+          <span class="org-title-sub">Vikas Samiti</span>
+          <span class="org-title-hindi" lang="hi">गौतमबुद्ध नगर विकास समिति</span>
         </div>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link active">About Us</a>
-        <a href="initiatives.html" class="nav-link">Our Initiatives</a>
-        <a href="gallery.html" class="nav-link">Gallery</a>
-        <div class="nav-item nav-dropdown">
-          <a href="javascript:void(0)" class="nav-link dropdown-toggle">
-            Get Involved <i data-lucide="chevron-down" class="dropdown-icon"></i>
-          </a>
-          <div class="dropdown-menu">
-            <a href="donate.html" class="dropdown-item">
-              <i data-lucide="heart" class="item-icon"></i>
-              <div>
-                <strong>Make a Donation</strong>
-                <span class="item-desc">Online Contribution Portal & 80G Receipt</span>
-              </div>
-            </a>
-            <a href="volunteer.html" class="dropdown-item">
-              <i data-lucide="users" class="item-icon"></i>
-              <div>
-                <strong>Volunteer With Us</strong>
-                <span class="item-desc">Register As A GBNVS Volunteer</span>
-              </div>
-            </a>
-          </div>
-        </div>
-        <a href="media-events.html" class="nav-link">Media & Events</a>
-        <a href="contact.html" class="nav-link">Contact Us</a>
-      </nav>
-
       <div class="nav-cta">
-        <a href="volunteer.html" class="btn btn-primary btn-sm">Volunteer Now</a>
+        <a href="donate.html" class="btn btn-primary btn-sm">
+          <i data-lucide="heart" style="width: 15px; height: 15px;"></i> Support / Donate
+        </a>
+        <a href="volunteer.html" class="btn btn-outline btn-sm">Volunteer</a>
       </div>
 
       <button class="mobile-toggle" aria-label="Toggle Menu">
         <i data-lucide="menu"></i>
       </button>
+    </div>
+
+    <div class="header-gold-divider"></div>
+
+    <div class="header-nav-bar">
+      <div class="container header-nav-inner">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link active">About</a>
+          <a href="index.html#focus-areas" class="nav-link">Focus Areas</a>
+          <a href="index.html#civic-tracker" class="nav-link">Civic Issues</a>
+          <a href="initiatives.html" class="nav-link">Initiatives</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <div class="nav-item nav-dropdown">
+            <a href="javascript:void(0)" class="nav-link dropdown-toggle">
+              Get Involved <i data-lucide="chevron-down" class="dropdown-icon"></i>
+            </a>
+            <div class="dropdown-menu">
+              <a href="donate.html" class="dropdown-item">
+                <i data-lucide="heart" class="item-icon"></i>
+                <div>
+                  <strong>Make a Donation</strong>
+                  <span class="item-desc">Online Contribution Portal &amp; 80G Receipt</span>
+                </div>
+              </a>
+              <a href="volunteer.html" class="dropdown-item">
+                <i data-lucide="users" class="item-icon"></i>
+                <div>
+                  <strong>Volunteer With Us</strong>
+                  <span class="item-desc">Register As A GBNVS Volunteer</span>
+                </div>
+              </a>
+              <a href="media-events.html" class="dropdown-item">
+                <i data-lucide="newspaper" class="item-icon"></i>
+                <div>
+                  <strong>Media &amp; Events</strong>
+                  <span class="item-desc">Field Drives &amp; Community Campaigns</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <a href="contact.html" class="nav-link">Contact Us</a>
+        </nav>
+
+        <a href="index.html#know-your-district" class="header-district-link">
+          <i data-lucide="landmark" style="width: 15px; height: 15px;"></i>
+          Know Your District
+        </a>
+      </div>
     </div>
   </header>
 
@@ -143,29 +168,29 @@
       <!-- Vision & Mission Cards -->
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
         <div
-          style="background: #ffffff; padding: 2.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-subtle);">
+          style="background: var(--warm-white); padding: 2.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-warm); box-shadow: var(--shadow-subtle);">
           <div
-            style="width: 52px; height: 52px; background: rgba(5, 150, 105, 0.1); color: var(--primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem;">
+            style="width: 48px; height: 48px; background: var(--pale-blue); color: var(--royal-blue); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.15rem;">
             <i data-lucide="eye"></i>
           </div>
-          <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--dark-bg);">Our Vision</h3>
-          <p style="color: var(--text-muted); font-size: 1.02rem; line-height: 1.7;">
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--royal-blue);">Our Vision</h3>
+          <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.7;">
             To create an inclusive, self-reliant, and ecologically harmonious society where every child receives quality
-            education, every woman achieves financial dignity, and every rural household accesses healthcare and clean
-            environment.
+            education, every woman achieves financial dignity, and every household accesses healthcare and civic
+            governance.
           </p>
         </div>
 
         <div
-          style="background: #ffffff; padding: 2.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-subtle);">
+          style="background: var(--pale-blue); padding: 2.25rem; border-radius: var(--radius-md); border: 1px solid rgba(23, 79, 145, 0.16); box-shadow: var(--shadow-subtle);">
           <div
-            style="width: 52px; height: 52px; background: rgba(245, 158, 11, 0.1); color: var(--accent); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1.25rem;">
+            style="width: 48px; height: 48px; background: var(--pale-red); color: var(--primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.15rem;">
             <i data-lucide="target"></i>
           </div>
-          <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--dark-bg);">Our Mission</h3>
-          <p style="color: var(--text-muted); font-size: 1.02rem; line-height: 1.7;">
-            To execute community-centric developmental programs through active multi-stakeholder collaboration,
-            sustainable skill building, grassroots healthcare delivery, and environmental conservation drives.
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--primary);">Our Mission</h3>
+          <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.7;">
+            To execute community-centric developmental programs and citizen advocacy through active multi-stakeholder
+            collaboration, sustainable skill building, healthcare delivery, and environmental conservation drives.
           </p>
         </div>
       </div>
@@ -173,44 +198,42 @@
   </section>
 
   <!-- Collective Developmental Approach Framework Detailed -->
-  <section class="section-padding bg-dark">
+  <section class="section-padding approach-section">
     <div class="container">
       <div class="section-header">
-        <span class="section-subtitle" style="background: rgba(5, 150, 105, 0.2); color: var(--primary-light);">The
+        <span class="section-subtitle"
+          style="background: rgba(255, 255, 255, 0.14); color: var(--accent-light); border-color: rgba(233, 185, 46, 0.4);">The
           Framework</span>
         <h2 class="section-title" style="color: #ffffff;">The Collective Developmental Approach</h2>
-        <p class="section-description" style="color: #cbd5e1;">
-          GBNVS functions on a 4-dimensional ecosystem model that bridges policy, community, corporate CSR, and youth
-          volunteers.
+        <p class="section-description" style="color: rgba(255, 255, 255, 0.85);">
+          GBNVS functions on a multi-stakeholder ecosystem model that bridges civic authorities, residents, corporate
+          CSR, and youth volunteers.
         </p>
       </div>
 
       <div class="initiatives-grid">
-        <div
-          style="background: rgba(30, 41, 59, 0.7); padding: 2rem; border-radius: var(--radius-md); border: 1px solid rgba(255, 255, 255, 0.1);">
-          <div style="font-size: 2rem; color: var(--primary-light); margin-bottom: 1rem;"><i data-lucide="users"></i>
+        <div class="approach-card">
+          <div style="font-size: 1.75rem; color: var(--accent); margin-bottom: 0.85rem;"><i data-lucide="users"></i>
           </div>
-          <h4 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.5rem;">1. Community Ownership</h4>
-          <p style="color: #94a3b8; font-size: 0.92rem;">Local Gram Panchayats and self-help group leaders co-design
-            initiatives, ensuring local relevance and long-term sustainability.</p>
+          <h4 style="color: #ffffff; font-size: 1.2rem; margin-bottom: 0.5rem;">1. Community Ownership</h4>
+          <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.92rem;">RWAs, Gram Panchayats, and self-help group
+            leaders co-design initiatives, ensuring local relevance and long-term sustainability.</p>
         </div>
 
-        <div
-          style="background: rgba(30, 41, 59, 0.7); padding: 2rem; border-radius: var(--radius-md); border: 1px solid rgba(255, 255, 255, 0.1);">
-          <div style="font-size: 2rem; color: var(--accent-light); margin-bottom: 1rem;"><i
+        <div class="approach-card">
+          <div style="font-size: 1.75rem; color: var(--accent); margin-bottom: 0.85rem;"><i
               data-lucide="building-2"></i></div>
-          <h4 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.5rem;">2. Corporate CSR Synergies</h4>
-          <p style="color: #94a3b8; font-size: 0.92rem;">Partnering with industrial and corporate enterprises in
-            Noida/Greater Noida for impactful CSR allocation and compliance.</p>
+          <h4 style="color: #ffffff; font-size: 1.2rem; margin-bottom: 0.5rem;">2. Corporate CSR Synergies</h4>
+          <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.92rem;">Partnering with industrial and corporate
+            enterprises in Noida/Greater Noida for impactful CSR allocation and compliance.</p>
         </div>
 
-        <div
-          style="background: rgba(30, 41, 59, 0.7); padding: 2rem; border-radius: var(--radius-md); border: 1px solid rgba(255, 255, 255, 0.1);">
-          <div style="font-size: 2rem; color: var(--secondary-light); margin-bottom: 1rem;"><i
+        <div class="approach-card">
+          <div style="font-size: 1.75rem; color: var(--accent); margin-bottom: 0.85rem;"><i
               data-lucide="graduation-cap"></i></div>
-          <h4 style="color: #ffffff; font-size: 1.25rem; margin-bottom: 0.5rem;">3. Youth & Student Volunteers</h4>
-          <p style="color: #94a3b8; font-size: 0.92rem;">Engaging university students and young professionals in active
-            weekend teaching, tree planting, and medical drives.</p>
+          <h4 style="color: #ffffff; font-size: 1.2rem; margin-bottom: 0.5rem;">3. Youth &amp; Student Volunteers</h4>
+          <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.92rem;">Engaging university students and young
+            professionals in active weekend teaching, tree planting, and medical drives.</p>
         </div>
       </div>
     </div>
@@ -221,7 +244,7 @@
     <div class="container">
       <div class="section-header">
         <span class="section-subtitle">Dedicated Leadership</span>
-        <h2 class="section-title">Governing Board & Mentors</h2>
+        <h2 class="section-title">Governing Board &amp; Mentors</h2>
         <p class="section-description">Guiding GBNVS with unwavering integrity, administrative experience, and deep
           social commitment.</p>
       </div>
@@ -229,11 +252,11 @@
       <div class="initiatives-grid">
         <div class="initiative-card" style="text-align: center; padding: 2rem;">
           <div
-            style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #ffffff; margin: 0 auto 1.25rem auto; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 800;">
-            RS
+            style="width: 92px; height: 92px; border-radius: 50%; background: var(--primary); color: #ffffff; margin: 0 auto 1.15rem auto; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 2rem; font-weight: 700;">
+            RP
           </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 4px;">Rashmi Pandey</h3>
-          <p style="color: var(--primary); font-weight: 700; font-size: 0.85rem; margin-bottom: 12px;">President &
+          <h3 style="font-size: 1.25rem; margin-bottom: 4px;">Rashmi Pandey</h3>
+          <p style="color: var(--primary); font-family: var(--font-nav); font-weight: 600; font-size: 0.85rem; margin-bottom: 10px;">President &amp;
             Founder</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Social reformer with over 18 years of grassroots
             experience in Gautam Buddha Nagar rural development.</p>
@@ -241,22 +264,22 @@
 
         <div class="initiative-card" style="text-align: center; padding: 2rem;">
           <div
-            style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-dark)); color: #ffffff; margin: 0 auto 1.25rem auto; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 800;">
-            SV
+            style="width: 92px; height: 92px; border-radius: 50%; background: var(--royal-blue); color: #ffffff; margin: 0 auto 1.15rem auto; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 2rem; font-weight: 700;">
+            AS
           </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 4px;">Anoop Soni</h3>
-          <p style="color: var(--accent); font-weight: 700; font-size: 0.85rem; margin-bottom: 12px;">Secretary</p>
+          <h3 style="font-size: 1.25rem; margin-bottom: 4px;">Anoop Soni</h3>
+          <p style="color: var(--royal-blue); font-family: var(--font-nav); font-weight: 600; font-size: 0.85rem; margin-bottom: 10px;">Secretary</p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Pioneer in micro-finance and women self-help group
             formation across 30+ Panchayats.</p>
         </div>
 
         <div class="initiative-card" style="text-align: center; padding: 2rem;">
           <div
-            style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--secondary), #0369a1); color: #ffffff; margin: 0 auto 1.25rem auto; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 800;">
-            DR
+            style="width: 92px; height: 92px; border-radius: 50%; background: var(--footer-bg); color: var(--accent); margin: 0 auto 1.15rem auto; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 2rem; font-weight: 700;">
+            SG
           </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 4px;">Shyam Gupta</h3>
-          <p style="color: var(--secondary); font-weight: 700; font-size: 0.85rem; margin-bottom: 12px;">Tresurer
+          <h3 style="font-size: 1.25rem; margin-bottom: 4px;">Shyam Gupta</h3>
+          <p style="color: var(--royal-blue); font-family: var(--font-nav); font-weight: 600; font-size: 0.85rem; margin-bottom: 10px;">Treasurer
           </p>
           <p style="color: var(--text-muted); font-size: 0.9rem;">Senior public health expert overseeing rural
             preventive healthcare and free diagnostic camps.</p>
@@ -265,75 +288,69 @@
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- 08 Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col">
-        <a href="index.html" class="brand-logo"
-          style="margin-bottom: 1.25rem; display: inline-flex; align-items: center; gap: 12px;">
-          <img src="assets/images/logo.jpg" alt="गौतमबुद्ध नगर विकास समिति Logo"
-            style="height: 50px; width: auto; max-width: 180px; object-fit: contain; border-radius: 8px;">
+        <a href="index.html" class="brand-logo" style="margin-bottom: 1.15rem;">
+          <div class="footer-logo-badge">
+            <img src="assets/images/logo.jpg" alt="Gautam Buddha Nagar Vikas Samiti Logo">
+          </div>
           <div class="brand-text">
-            <h1
-              style="font-size: 1.15rem; font-weight: 800; line-height: 1.15; color: #ffffff; letter-spacing: -0.2px;">
-              गौतमबुद्ध नगर विकास समिति</h1>
-            <p
-              style="font-size: 0.72rem; color: var(--primary-light); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px;">
-              GBN VIKAS SAMITI</p>
+            <span class="org-title-top" style="color: #ffffff; font-size: 0.95rem;">Gautam Buddha Nagar</span>
+            <span class="org-title-sub" style="color: var(--accent); font-size: 0.85rem;">Vikas Samiti</span>
           </div>
         </a>
-        <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.25rem;">
-          Gautam Buddha Nagar Vikas Samiti is a non profit social organization. We are working with a collective
-          developmental approach.
+        <p style="line-height: 1.65; margin-bottom: 0.85rem;">
+          <strong>Residents' Voice. Collective Action. Better Governance.</strong><br>
+          Residents' Rights, Civic Advocacy &amp; Community Development Organisation.
         </p>
-        <p style="font-size: 0.85rem; color: var(--accent-light); font-weight: 700;">
-          Reg. No: GBN/NGO/2018/4892 | 80G & 12A Certified
+        <p style="font-size: 0.84rem; color: var(--accent-light); font-weight: 600;">
+          Reg. No: GBN/NGO/2018/4892 | 80G &amp; 12A Certified
         </p>
       </div>
 
       <div class="footer-col">
         <h4>Quick Links</h4>
         <ul class="footer-links">
-          <li><a href="about.html">About GBNVS</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#focus-areas">Focus Areas</a></li>
+          <li><a href="index.html#civic-tracker">Civic Issues</a></li>
+          <li><a href="index.html#know-your-district">Know Your District</a></li>
           <li><a href="initiatives.html">Our Initiatives</a></li>
-          <li><a href="gallery.html">Photo & Video Gallery</a></li>
-          <li><a href="donate.html">Make a Donation</a></li>
-          <li><a href="volunteer.html">Volunteer With Us</a></li>
-          <li><a href="javascript:void(0)" onclick="openTestimonialFeedbackModal()"
-              style="color: var(--primary-light); font-weight: 700;">⭐ Share Feedback</a></li>
-          <li><a href="media-events.html">News & Events</a></li>
-          <li><a href="contact.html">Contact & Location</a></li>
+          <li><a href="gallery.html">Photo &amp; Video Gallery</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Key Focus Areas</h4>
+        <h4>Get Involved</h4>
         <ul class="footer-links">
-          <li><a href="initiatives.html#education">Child Literacy & Education</a></li>
-          <li><a href="initiatives.html#women">Women Skill Development</a></li>
-          <li><a href="initiatives.html#health">Free Rural Health Camps</a></li>
-          <li><a href="initiatives.html#environment">Green Tree Drives</a></li>
-          <li><a href="initiatives.html#rural">Village Infrastructure</a></li>
+          <li><a href="donate.html">Make a Donation (80G)</a></li>
+          <li><a href="volunteer.html">Volunteer With Us</a></li>
+          <li><a href="media-events.html">Media &amp; Events</a></li>
+          <li><a href="contact.html">Raise a Civic Issue</a></li>
+          <li><a href="javascript:void(0)" onclick="openTestimonialFeedbackModal()"
+              style="color: var(--accent-light); font-weight: 600;">Share Community Feedback</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4>Contact HQ</h4>
-        <p style="font-size: 0.9rem; margin-bottom: 8px;">📍 Sector 62, Noida, Gautam Buddha Nagar, Uttar Pradesh 201309
-        </p>
-        <p style="font-size: 0.9rem; margin-bottom: 8px;">📞 +91 98712 34567 / +91 98100 98765</p>
-        <p style="font-size: 0.9rem; margin-bottom: 1rem;">✉️ contact@gbnvsamiti.org</p>
-        <!-- <a href="donate.html" class="btn btn-accent btn-sm">Donate Online</a> -->
+        <h4>Contact</h4>
+        <p style="margin-bottom: 8px;">✉️ <a href="mailto:gbnvsamiti@gmail.com">gbnvsamiti@gmail.com</a></p>
+        <p style="margin-bottom: 8px;">📞 <a href="tel:+919873939572">+91 9873939572</a></p>
+        <p style="margin-bottom: 1.15rem;">📍 Sector 62, Noida, Gautam Buddha Nagar, UP 201309</p>
+        <a href="donate.html" class="btn btn-gold btn-sm">Support Our Work</a>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="container footer-bottom-flex">
-        <p>&copy; 2026 GBNVS All Rights Reserved. | Built By <a href="https://www.amnsinfotech.com/"
-            target="_blank">AMNS Infotech</a></p>
-        <div style="display: flex; gap: 20px;">
-          <a href="#">Privacy Policy</a>
-          <a href="#">80G Certificate</a>
+        <p>&copy; 2026 Gautam Buddha Nagar Vikas Samiti (GBNVS). All Rights Reserved.</p>
+        <div style="display: flex; gap: 18px; flex-wrap: wrap;">
+          <a href="about.html">Privacy Policy</a>
+          <a href="about.html">Disclaimer</a>
+          <a href="contact.html">Terms</a>
+          <a href="https://www.amnsinfotech.com/" target="_blank" rel="noopener noreferrer">Built By AMNS Infotech</a>
         </div>
       </div>
     </div>
@@ -341,27 +358,30 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-drawer">
-    <button class="drawer-close">&times;</button>
+    <button class="drawer-close" aria-label="Close Menu">&times;</button>
     <div class="drawer-links">
       <a href="index.html" class="drawer-link">Home</a>
-      <a href="about.html" class="drawer-link active">About Us</a>
-      <a href="initiatives.html" class="drawer-link">Our Initiatives</a>
+      <a href="about.html" class="drawer-link active">About</a>
+      <a href="index.html#focus-areas" class="drawer-link">Focus Areas</a>
+      <a href="index.html#civic-tracker" class="drawer-link">Civic Issues</a>
+      <a href="index.html#know-your-district" class="drawer-link">Know Your District</a>
+      <a href="initiatives.html" class="drawer-link">Initiatives</a>
       <a href="gallery.html" class="drawer-link">Gallery</a>
       <div class="drawer-dropdown">
         <span class="drawer-link"
           style="display: flex; align-items: center; justify-content: space-between; cursor: default;">Get Involved <i
             data-lucide="chevron-down" style="width: 14px; height: 14px;"></i></span>
         <div class="drawer-sublinks">
-          <a href="donate.html" class="drawer-sublink">
-            <i data-lucide="heart"></i> Make a Donation
-          </a>
-          <a href="volunteer.html" class="drawer-sublink">
-            <i data-lucide="users"></i> Volunteer With Us
-          </a>
+          <a href="donate.html" class="drawer-sublink"><i data-lucide="heart"></i> Make a Donation</a>
+          <a href="volunteer.html" class="drawer-sublink"><i data-lucide="users"></i> Volunteer With Us</a>
+          <a href="media-events.html" class="drawer-sublink"><i data-lucide="newspaper"></i> Media &amp; Events</a>
         </div>
       </div>
-      <a href="media-events.html" class="drawer-link">Media & Events</a>
       <a href="contact.html" class="drawer-link">Contact Us</a>
+    </div>
+    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; flex-direction: column; gap: 10px;">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Raise a Civic Issue</a>
+      <a href="volunteer.html" class="btn btn-gold" style="width: 100%;">Volunteer With Us</a>
     </div>
   </div>
   <div class="drawer-overlay"></div>

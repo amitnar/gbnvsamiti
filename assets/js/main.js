@@ -215,7 +215,7 @@ function initFormHandlers() {
           const parentCard = opt.closest('.fee-option-card');
           if (parentCard) {
             parentCard.classList.add('active');
-            parentCard.style.borderColor = 'var(--primary)';
+            parentCard.style.borderColor = 'var(--royal-blue)';
           }
         });
       });
@@ -346,15 +346,15 @@ function showToast(msg) {
       position: fixed;
       bottom: 30px;
       right: 30px;
-      background: var(--dark-bg, #0f172a);
+      background: var(--footer-bg, #142D47);
       color: #ffffff;
-      padding: 16px 26px;
-      border-radius: 12px;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
-      border: 1px solid var(--primary, #059669);
-      font-family: 'Outfit', sans-serif;
+      padding: 16px 24px;
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(20,45,71,0.3);
+      border: 1px solid var(--accent, #E9B92E);
+      font-family: 'Poppins', sans-serif;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       z-index: 999999;
       display: flex;
       align-items: center;
@@ -717,7 +717,7 @@ window.openTestimonialFeedbackModal = function () {
     <div class="feedback-modal-card">
       <div style="display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.25rem;">
         <div style="display: flex; align-items: center; gap: 12px;">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(5,150,105,0.15); display: flex; align-items: center; justify-content: center; color: var(--primary); flex-shrink: 0;">
+          <div style="width: 44px; height: 44px; border-radius: 10px; background: var(--pale-blue); display: flex; align-items: center; justify-content: center; color: var(--royal-blue); flex-shrink: 0;">
             <i data-lucide="message-square-heart" style="width: 24px; height: 24px;"></i>
           </div>
           <div>
@@ -865,7 +865,7 @@ window.handleTestimonialSubmit = function (e) {
   if (card) {
     card.innerHTML = `
       <div style="text-align: center; padding: 2.5rem 1rem;">
-        <div style="width: 64px; height: 64px; border-radius: 50%; background: rgba(5,150,105,0.15); color: var(--primary); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem auto;">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: var(--soft-green); color: #166534; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem auto;">
           <i data-lucide="check-circle" style="width: 36px; height: 36px;"></i>
         </div>
         <h3 style="font-size: 1.45rem; font-weight: 800; color: var(--dark-bg); margin-bottom: 8px;">Thank You, ${name}! 🎉</h3>
@@ -895,7 +895,7 @@ window.handleTestimonialSubmit = function (e) {
     newSlide.innerHTML = `
       <div class="testimonial-card">
         <div>
-          <span class="testimonial-tag" style="background: rgba(5, 150, 105, 0.12); color: var(--primary);">
+          <span class="testimonial-tag" style="background: var(--pale-blue); color: var(--royal-blue);">
             ${category}
           </span>
           <div class="testimonial-stars">
@@ -906,7 +906,7 @@ window.handleTestimonialSubmit = function (e) {
           </p>
         </div>
         <div class="testimonial-author">
-          <div class="testimonial-avatar" style="background: linear-gradient(135deg, #059669, #34d399);">
+          <div class="testimonial-avatar" style="background: var(--royal-blue);">
             ${initials}
           </div>
           <div class="testimonial-info">
